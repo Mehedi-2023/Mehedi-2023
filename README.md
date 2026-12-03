@@ -39,7 +39,7 @@
 
 > 🎯 **Goal:** Build meaningful digital products that combine great design, powerful functionality, and reliable engineering.
 
-<table>
+<table width = "100%">
 <tr>
 <td width="50%" valign="top">
 
