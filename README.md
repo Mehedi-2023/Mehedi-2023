@@ -39,8 +39,8 @@
 
 > 🎯 **Goal:** Build meaningful digital products that combine great design, powerful functionality, and reliable engineering.
 
-<table width = "100%">
-<tr>
+<table>
+<tr width = "100%">
 <td width="50%" valign="top">
 
 ### 💡 What I Focus On
@@ -130,7 +130,7 @@ Open to: Freelance & Collaboration
 
 ## 💎 What I Do
 
-<table>
+<table  width = "100%">
 <tr>
 <td width="50%" valign="top">
 
